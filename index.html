@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guardiões Da Noite</title>
+
+    <link rel="icon" type="image/png" href="ChatGPT Image 4 de mar. de 2026, 11_35_53.png">
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&family=Inter:wght@500;600&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body class="intro-mode"> <header id="mainHeader" style="display: none;">
+    <h1>Guardiões da Noite : A Ordem dos Caçadores</h1>
+</header>
+
+<div class="intro-screen">
+    <canvas id="snowCanvas"></canvas>
+
+       <div class="book-wrapper">
+        <div class="book-container">
+            <div class="smoke-effect"></div>
+            
+            <div class="book-pages"></div>
+            <div class="book-cover" id="bookCover">
+                <canvas id="goldSmoke"></canvas>
+
+               
+            </div>
+        </div>
+
+        <button id="startReading">COMEÇAR A LER</button>
+    </div>
+</div>
+
+<div class="layout" id="layout" style="display: none;">
+    <aside class="sidebar">
+        <button id="darkModeToggle" onclick="toggleDarkMode()">
+    🌙 Modo Noturno
+</button>
+        <h3>Capítulos</h3>
+        <div id="chapterList"></div>
+    </aside>
+
+    <main class="content">
+        <div id="chapterContent"></div>
+
+        <div class="navigation">
+            <button onclick="prevChapter()">◀ Anterior</button>
+            <button onclick="nextChapter()">Próximo ▶</button>
+            <div class="bookmark-controls">
+    <button onclick="saveBookmark()">📌 Salvar Marcador</button>
+    <button onclick="removeBookmark()">❌ Remover Marcador</button>
+</div>
+
+        </div>
+
+        
+    </main>
+</div>
+
+<audio id="pageSound" src="page-flip.mp3"></audio>
+<audio id="bgMusic" loop>
+    <source src="musica-medieval.mp3" type="audio/mpeg">
+</audio>
+
+<script src="chapters.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

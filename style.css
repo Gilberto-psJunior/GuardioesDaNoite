@@ -1,0 +1,1273 @@
+body {
+    margin: 0;
+    background: #ffffff;
+    color: #000000;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+header {
+    background: linear-gradient(to right, #2c1a0f, #140d08);
+    padding: 30px;
+    text-align: center;
+    border-bottom: 2px solid #6b3e1f;
+}
+
+header h1 {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+}
+
+.layout {
+    display: flex;
+}
+
+.sidebar {
+    width: 280px;
+    background: #141414;
+    padding: 20px;
+    height: 100vh;
+    overflow-y: auto;
+    border-right: 1px solid #3a2a1d;
+}
+
+.chapter-link {
+    padding: 8px 0;
+    cursor: pointer;
+    color: #c9b79c;
+}
+
+.chapter-link:hover {
+    color: white;
+}
+
+.content {
+    flex: 1;
+    padding: 40px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.content h2 {
+    font-family: 'Cinzel', serif;
+}
+
+.content img {
+    max-width: 100%;
+    margin: 50px auto;
+
+    display: block;
+    border: 2px solid #6b3e1f;
+}
+
+.navigation {
+    margin-top: 40px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 15px;
+    padding-top: 20px;
+    margin-top: 20px;
+    background: #6b3e1f;
+    color: white;
+    border: none;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 05%;
+}
+
+button:hover {
+    background: #8a4f27;
+}
+#subtittle{
+    font-size: large;
+}
+
+#cover{
+    font-size: 18px;
+    line-height: 10 px;
+}
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #1a1a1a, #000);
+    font-family: 'Georgia', serif;
+    overflow-x: hidden;
+}
+
+/* Tela inicial */
+.intro-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 2000px;
+    position: relative;
+}
+
+/* Livro */
+.book-container {
+    width: 320px;
+    height: 420px;
+    position: relative; 
+    margin: auto;
+}
+
+
+.book-cover {
+   
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(145deg, #3b2a1f, #1f140d);
+    border: 4px solid #c9a227;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transform-origin: left center;
+    transition: transform 1.4s ease;
+
+    z-index: 2; /* FICA NA FRENTE */
+
+
+}
+
+.book-cover h1 {
+    color: #c9a227;
+    text-align: center;
+    padding: 20px;
+}
+
+.book-cover button {
+    padding: 10px 20px;
+    background: #c9a227;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.book-cover.open {
+    transform: rotateY(-120deg);
+}
+
+
+
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .book-container {
+        width: 220px;
+        height: 320px;
+    }
+}
+/* ================= BASE ================= */
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at center, #ece8e8, #f7f5f5);
+    color: #000000;
+    font-family: 'Cormorant Garamond', serif;
+    overflow-x: hidden;
+}
+
+header {
+    background: linear-gradient(to right, #2c1a0f, #140d08);
+    padding: 25px;
+    text-align: center;
+    border-bottom: 2px solid #6b3e1f;
+}
+
+header h1 {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+}
+
+/* Intro nova */
+
+.intro-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 2000px;
+    position: relative;
+    transition: opacity 1s;
+}
+
+
+
+@keyframes sparkle {
+    from { transform: translateY(0); }
+    to { transform: translateY(-300px); }
+}
+
+.book-container {
+    width: 320px;
+    height: 420px;
+}
+
+.book-cover {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(145deg, #3b2a1f, #f5f3f1);
+    border: 4px solid #c9a227;
+    border-radius: 12px;
+    box-shadow: 0 0 50px rgba(201,162,39,0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform-origin: left;
+    transition: transform 1.6s ease;
+}
+
+.book-cover h1 {
+    text-align: center;
+    padding: 20px;
+    color: #c9a227;
+    font-family: 'Cinzel', serif;
+}
+
+.book-cover button {
+    padding: 12px 25px;
+    background: #c9a227;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.book-cover.open {
+    transform: rotateY(-120deg);
+}
+
+/* ================= LAYOUT LIVRO ================= */
+
+.layout {
+    display: none;
+}
+
+.sidebar {
+    width: 250px;
+    background: #141414;
+    padding: 20px;
+    height: 100vh;
+    overflow-y: auto;
+    border-right: 1px solid #3a2a1d;
+}
+
+.chapter-link {
+    padding: 8px 0;
+    cursor: pointer;
+    color: #c9b79c;
+}
+
+.chapter-link:hover {
+    color: white;
+}
+
+.content {
+    flex: 1;
+    padding: 30px;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+    animation: fadeIn 0.6s ease;
+}
+
+.content img {
+    max-width: 100%;
+    margin: 20px auto;
+    display: block;
+    border: 2px solid #6b3e1f;
+}
+
+.navigation {
+    margin-top: 30px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 15px;
+    background: #6b3e1f;
+    color: white;
+    border: none;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #8a4f27;
+}
+
+.comments {
+    margin-top: 40px;
+    border-top: 1px solid #6b3e1f;
+    padding-top: 20px;
+}
+
+
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid #3a2a1d;
+    }
+
+    .book-container {
+        width: 230px;
+        height: 330px;
+    }
+}
+ /* ===== PÁGINAS INTERNAS ===== */
+
+.book-pages {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(to right, #f5f0e6 0%, #e8e1d5 100%);
+    border-radius: 12px;
+
+    box-shadow:
+        inset 0 0 20px rgba(0,0,0,0.4),
+        5px 0 15px rgba(0,0,0,0.5);
+
+    z-index: 1; /* atrás da capa */
+}
+
+/* ===== RESPONSIVO MOBILE ===== */
+
+@media (max-width: 768px) {
+
+    .intro-screen {
+        height: 100vh;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        perspective: 900px;
+    }
+
+    .book-container {
+        width: 85vw;
+        height: 55vh;
+        max-width: 350px;
+    }
+
+    .book-cover {
+        border-width: 3px;
+    }
+
+    .book-cover h1 {
+        font-size: 18px;
+        text-align: center;
+        padding: 10px;
+    }
+
+    #startReading {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+}
+.book-cover {
+    background: 
+        url("Midia/istockphoto-467429011-612x612.jpg");
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: multiply;
+
+    border: 4px solid #c9a227;
+    box-shadow: 
+        inset 0 0 40px rgba(0,0,0,0.8),
+        0 0 30px rgba(0,0,0,0.5);
+}
+.book-cover {
+    border: 3px solid transparent;
+
+    border-image: linear-gradient(
+        145deg,
+        #8a6d2f,
+        #c9a227,
+        #f1d77a,
+        #a8841a,
+        #6e541d
+    ) 1;
+
+    box-shadow:
+        inset 0 0 40px rgba(0,0,0,0.8),
+        0 15px 30px rgba(0,0,0,0.5);
+}
+.book-cover h1 {
+    font-family: "Cinzel", serif;
+    font-size: 26px;
+    letter-spacing: 2px;
+    text-align: center;
+
+    color: #e6d6a8;
+
+    text-shadow:
+        0 1px 0 #000,
+        0 2px 4px rgba(0,0,0,0.8);
+
+    padding: 20px;
+}
+#startReading {
+    font-family: "Cinzel", serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+
+    padding: 12px 28px;
+
+    color: #f5f5f5;
+    
+    text-shadow: 2px 2px 4px black;
+
+
+    background: linear-gradient(
+        145deg,
+        #6e541d,
+        #a8841a,
+        #f1d77a,
+        #8a6d2f
+    );
+
+    border: 2px solid #5a4318;
+    border-radius: 6px;
+
+    box-shadow:
+        inset 0 2px 3px rgba(255,255,255,0.3),
+        inset 0 -3px 5px rgba(0,0,0,0.6),
+        0 5px 10px rgba(0,0,0,0.5);
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#startReading:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        inset 0 2px 3px rgba(255,255,255,0.4),
+        inset 0 -3px 5px rgba(0,0,0,0.6),
+        0 8px 15px rgba(0,0,0,0.6);
+}
+
+.chapters-section {
+    background: #f4f1ea;
+    padding: 40px 20px;
+}
+
+.chapter-content {
+    max-width: 680px;
+    margin: 0 auto;
+    font-family: "Georgia", serif;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #2b2b2b;
+}
+@media (max-width: 768px) {
+    .chapter-content {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}
+/* ================= 1. BASE E INTRO (PRETO TOTAL) ================= */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000; /* Fundo inicial preto absoluto */
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    transition: background-color 1s ease;
+}
+
+.intro-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 2000px;
+    position: relative;
+    background-color: #000000;
+    z-index: 10;
+}
+
+
+
+/* ================= 3. LAYOUT ESTILO WATTPAD ================= */
+#layout {
+    display: none; /* Ativado pelo JS */
+    background-color: #d5dbc2; /* Fundo branco de leitura */
+    min-height: 100vh;
+    color: #333333;
+}
+
+/* Sidebar lateral clara e fixa */
+.sidebar {
+    width: 280px;
+    background: #b3b1b10a;
+    padding: 40px 20px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    border-right: 1px solid #eeeeee;
+    overflow-y: auto;
+}
+
+.sidebar h3 {
+    font-family: 'Cinzel', serif;
+    color: #111;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.chapter-link {
+    padding: 12px 15px;
+    cursor: pointer;
+    color: #555;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.chapter-link:hover {
+    background-color: #f5f5f5;
+    color: #ff6122; /* Laranja Wattpad */
+}
+
+/* Área de Texto Centralizada */
+.content {
+    flex: 1;
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+#chapterContent {
+    max-width: 700px; /* Largura ideal para não cansar a vista */
+    width: 100%;
+    font-family: 'Georgia', serif;
+    font-size: 19px;
+    line-height: 1.85;
+    color: #222222;
+}
+
+#chapterContent h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 50px;
+    color: #000;
+}
+
+/* Imagens no estilo Wattpad */
+#chapterContent img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin: 30px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ================= 4. NAVEGAÇÃO E COMENTÁRIOS ================= */
+.navigation {
+    margin: 60px 0;
+    display: flex;
+    gap: 20px;
+}
+
+.navigation button {
+    padding: 12px 25px;
+    background: #f1f1f1;
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navigation button:hover {
+    background: #ff6122;
+    color: white;
+    border-color: #ff6122;
+}
+
+
+
+/* ================= 5. RESPONSIVO ================= */
+@media (max-width: 900px) {
+    #layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 20px;
+    }
+    .content {
+        padding: 30px 15px;
+    }
+    #chapterContent {
+        font-size: 17px;
+    }
+}
+/* Container do texto da história */
+.story-text p {
+    margin-bottom: 25px; /* Espaço entre parágrafos igual ao Wattpad */
+    line-height: 1.8;
+    text-align: left; /* Ou justify, se preferir o estilo clássico */
+    text-indent: 2em; /* O famoso recuo da primeira linha automática */
+}
+
+/* O primeiro parágrafo do capítulo ou texto após imagem não costuma ter recuo */
+.story-text p:first-of-type, 
+.story-text img + p {
+    text-indent: 0;
+}
+
+/* Estilo para diálogos (travessão) */
+.story-text p:contains("—") {
+    color: #1a1a1a;
+}
+/* Estilização suave para diálogos em negrito */
+.story-text p strong {
+    font-weight: 600; /* Um negrito menos agressivo */
+    color: #1a1a1a;   /* Cor levemente mais escura que o texto normal */
+}
+
+/* Garante que o travessão tenha um espaçamento correto */
+.story-text p {
+    margin-bottom: 20px;
+    text-indent: 2em; /* Recuo automático da primeira linha */
+}
+/* Fonte para o Título do Capítulo */
+#chapterContent h2 {
+    font-family: 'Merriweather', serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #111;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* Fonte principal do Texto (Igual ao Wattpad) */
+.story-text p {
+    font-family: 'Lora', serif; /* Fonte clássica de leitura digital */
+    font-size: 19px;            /* Tamanho ideal para web */
+    line-height: 1.85;          /* Espaçamento alto para não cansar */
+    color: #262626;             /* Um preto levemente suavizado */
+    margin-bottom: 24px;
+    letter-spacing: -0.01em;    /* Ajuste fino de leitura */
+    text-align: left;
+}
+
+/* Fonte para os Diálogos (Negrito Suave) */
+.story-text p strong {
+    font-weight: 700;
+    color: #000;
+}
+
+/* Fonte para a Sidebar e Menus */
+.sidebar h3, .chapter-link, .navigation button {
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+h5{
+    
+    font-family: 'Cinzel', serif;
+    font-size: 31 px;
+  font-weight: 700;
+    color: #000000a4; /* Cor dourada para combinar com a capa */
+    font-weight: bold;
+}
+/* 1. O Body começa preto para não vazar branco nas bordas */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000; /* Preto total */
+    overflow-x: hidden;
+    transition: background-color 0.5s ease;
+}
+
+/* 2. A Intro deve ocupar a tela inteira e ser fixa */
+.intro-screen {
+    position: fixed; /* Fixa para não rolar */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #000000; /* Preto total */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Fica acima de tudo */
+    transition: opacity 1s ease;
+}
+
+/* 3. O Layout de leitura (que é branco) começa escondido */
+#layout {
+    display: none; /* Só aparece via JS */
+    background-color: #ffffff; 
+    min-height: 100vh;
+}
+
+/* 4. Classe que o JS vai usar para destravar a rolagem */
+body.reading-mode {
+    background-color: #ffffff; /* O fundo do site muda para branco aqui */
+    overflow-y: auto;
+}
+/* Espaçamento para as imagens dentro da história */
+ img {
+    display: block;      /* Faz a imagem se comportar como um bloco solitário */
+    max-width: 100%;     /* Garante que ela não escape da tela no celular */
+    height: auto;        /* Mantém a proporção correta */
+    
+    /* O SEGREDO DO ESPAÇO: */
+    margin-top: 50px;    /* Espaço em cima */
+    margin-bottom: 80%; /* Espaço embaixo */
+    margin-left: auto;   /* Centraliza horizontalmente */
+    margin-right: auto;  /* Centraliza horizontalmente */
+
+    border-radius: 8px;  /* Opcional: deixa as pontas arredondadas e bonitas */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1); /* Opcional: uma sombra suave */
+}
+
+/* ================= CAPA DE LIVRO EM COURO ================= */
+
+.book-cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    /* Imagem de fundo com efeito de textura */
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), /* Escurece para parecer couro antigo */
+        url("Midia/capa.png");
+    background-size: cover;
+    background-position: center;
+    
+    /* Simulação de relevo e textura de couro */
+    border: 4px solid #c9a227; 
+    border-radius: 12px;
+    box-shadow: 
+        inset 0 0 50px rgba(0, 0, 0, 0.9), /* Sombra interna para profundidade */
+        10px 10px 30px rgba(0, 0, 0, 0.5); /* Sombra externa projetada */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transform-origin: left center;
+    transition: transform 1.6s ease;
+    z-index: 2;
+}
+
+/* Efeito de dourado no título dentro da capa */
+.book-cover h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    text-align: center;
+    padding: 20px;
+    
+    /* Efeito de Folha de Ouro */
+    color: #e6d6a8;
+    text-shadow: 
+        0 1px 0 #000, 
+        0 2px 5px rgba(201, 162, 39, 0.8), 
+        0 0 10px rgba(255, 255, 255, 0.2);
+    
+    letter-spacing: 2px;
+}
+
+/* Botão estilizado como fecho de metal */
+#startReading {
+    font-family: 'Cinzel', serif;
+    padding: 12px 28px;
+    background: linear-gradient(145deg, #a8841a, #f1d77a, #6e541d);
+    color: #1a0d08;
+    border: 2px solid #5a4318;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+#startReading:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+/* Container para alinhar o livro e o botão verticalmente */
+.book-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px; /* Espaço entre o livro e o botão */
+}
+
+/* Garante que o livro mantém o tamanho correto */
+.book-container {
+    width: 320px;
+    height: 420px;
+    
+}
+
+/* Estilo do Botão (agora posicionado em baixo) */
+#startReading {
+    position: relative; /* Removemos posicionamentos absolutos anteriores se houver */
+    font-family: "Cinzel", serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+    padding: 12px 35px;
+    color: #f5f5f5;
+    text-shadow: 2px 2px 4px black;
+    
+    /* Gradiente que simula metal dourado/envelhecido */
+    background: linear-gradient(145deg, #6e541d, #a8841a, #f1d77a, #8a6d2f);
+    border: 2px solid #5a4318;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#startReading:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(201, 162, 39, 0.4);
+    filter: brightness(1.1);
+}
+.book-cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    /* Imagem de fundo com efeito de couro */
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+        url("Midia/capa.png");
+    background-size: cover;
+    background-position: center;
+    
+    border: 3px solid #c9a227; 
+    border-radius: 12px;
+    box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.9);
+
+    /* ALINHAMENTO DO TÍTULO NO TOPO */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Alinha o conteúdo ao topo */
+    align-items: center;
+    padding-top: 40px; /* Empurra o H1 para baixo do topo o suficiente para ficar elegante */
+
+    transform-origin: left center;
+    transition: transform 1.6s ease;
+    z-index: 2;
+}
+
+.book-cover h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 26px;
+    text-align: center;
+    width: 80%; /* Garante que o texto não bata nas bordas da capa */
+    
+    color: #e6d6a8;
+    text-shadow: 
+        0 2px 4px rgba(0,0,0,0.9),
+        0 0 10px rgba(201, 162, 39, 0.5); /* Brilho dourado suave */
+    
+    letter-spacing: 2px;
+    margin: 0; /* Remove margens padrão que podem desalinhá-lo */
+}
+#startReading {
+    font-family: "Cinzel", serif;
+    padding: 15px 40px;
+    background: linear-gradient(145deg, #6e541d, #a8841a, #f1d77a, #8a6d2f);
+    color: white;
+    border: 2px solid #5a4318;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(201, 162, 39, 0.3);
+    transition: 0.3s;
+}
+
+#startReading:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(201, 162, 39, 0.6);
+}
+/* ================= 1. AJUSTES DO LIVRO (CAPA E PÁGINA IGUAIS) ================= */
+.book-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    z-index: 20; /* Garante que o conjunto fique acima da neve */
+    position: relative;
+}
+
+.book-container {
+    width: 320px;
+    height: 450px;
+    position: relative;
+    perspective: 1500px;
+}
+
+.book-cover {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url("Midia/capa.png") no-repeat center center;
+    background-size: cover; 
+    border: 3px solid #c9a227;
+    border-radius: 5px;
+    z-index: 10; /* Capa na frente */
+    transform-origin: left center;
+    transition: transform 1.6s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.book-pages {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #f5f0e6;
+    border-radius: 5px;
+    z-index: 5; /* Página atrás da capa */
+    box-shadow: inset 0 0 30px rgba(0,0,0,0.2);
+}
+
+
+
+.dark-mode #darkModeToggle {
+    background: #333;
+    color: #ff8c42;
+    border: 1px solid #ff8c42;
+}
+
+/* =========================
+   DARK MODE CORRIGIDO
+========================= */
+
+.dark-mode {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+}
+
+/* Área principal */
+.dark-mode .content {
+    background-color: #1e1e1e !important;
+}
+
+/* Texto do livro */
+.dark-mode .story-text,
+.dark-mode .story-text p,
+.dark-mode .story-text strong,
+.dark-mode h2 {
+    color: #e6e6e6 !important;
+}
+
+/* Sidebar */
+.dark-mode .sidebar {
+    background-color: #181818 !important;
+    border-right: 1px solid #333;
+}
+
+/* Links dos capítulos */
+.dark-mode .chapter-link {
+    color: #bbbbbb !important;
+}
+
+.dark-mode .chapter-link:hover {
+    color: #ff8c42 !important;
+}
+
+
+/* Marcadores */
+.dark-mode .pin {
+    color: #ff8c42 !important;
+}
+
+/* Barra de progresso */
+.dark-mode #progressBar {
+    background: #ff8c42 !important;
+}
+/* =========================
+   DARK MODE COMPLETO FIX
+========================= */
+
+/* Fundo geral */
+.dark-mode {
+    background-color: #121212 !important;
+}
+
+/* Remove qualquer fundo branco da área principal */
+.dark-mode .content {
+    background-color: transparent !important;
+}
+
+/* Fundo real da área de leitura */
+.dark-mode .story-text {
+    background-color: #1c1c1c !important;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+/* Remove faixas laterais */
+.dark-mode .layout {
+    background-color: #121212 !important;
+}
+
+/* Texto do livro */
+.dark-mode .story-text,
+.dark-mode .story-text p,
+.dark-mode .story-text strong,
+.dark-mode .story-text span,
+.dark-mode h2 {
+    color: #e6e6e6 !important;
+}
+
+/* Sidebar */
+.dark-mode .sidebar {
+    background-color: #181818 !important;
+}
+
+/* Capítulos */
+.dark-mode .chapter-link {
+    color: #bbbbbb !important;
+}
+
+.dark-mode .chapter-link:hover {
+    color: #ff8c42 !important;
+}
+
+/* Marcadores (pins) */
+.dark-mode .pin {
+    color: #ff8c42 !important;
+}
+
+/* Lista de marcadores lateral */
+.dark-mode #bookmarkList div {
+    color: #dddddd !important;
+}
+
+
+
+/* Barra de progresso */
+.dark-mode #progressBar {
+    background: #ff8c42 !important;
+}
+
+.dark-mode .sidebar h3{
+    color: white;
+}
+/* =========================
+   NEVASCA INTRO
+========================= */
+
+#snowCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+.intro-screen {
+    position: relative;
+    overflow: hidden;
+}
+
+
+.book-wrapper {
+    position: relative;
+    z-index: 2;
+}
+
+.aviso-leitura {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px 40px;
+
+    text-align: center;
+    font-family: "Georgia", serif;
+    font-size: 18px;
+    line-height: 1.8;
+
+    color: #3a2c1a;
+
+    background: linear-gradient(
+        to bottom,
+        #f5e6c8,
+        #e8d3a2
+    );
+
+    border: 3px solid #b89b5e;
+    border-radius: 6px;
+
+    box-shadow:
+        0 0 15px rgba(0,0,0,0.25),
+        inset 0 0 25px rgba(0,0,0,0.15);
+
+    position: relative;
+}
+.aviso-leitura::before,
+.aviso-leitura::after {
+    content: "✦ ✦ ✦";
+    display: block;
+    font-size: 30px;
+    margin: 15px 0;
+    color: #7a5c2e;
+}
+
+.content {
+    background: #f4efe6;
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.aviso-leitura {
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 35px 45px;
+
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    line-height: 1.8;
+
+    color: #3a2c1a;
+
+    background: linear-gradient(
+        to bottom,
+        #f5e6c8,
+        #e8d3a2
+    );
+
+    border: 3px solid #b89b5e;
+    border-radius: 6px;
+
+    box-shadow:
+        0 0 20px rgba(0,0,0,0.25),
+        inset 0 0 25px rgba(0,0,0,0.15);
+}
+
+.aviso-leitura::before,
+.aviso-leitura::after {
+    content: "✦ ✦ ✦";
+    display: block;
+    font-size: 20px;
+    margin: 15px 0;
+    color: #7a5c2e;
+}
+.dark-mode .content {
+    background: #1a1a1a;
+    color: #e8e8e8;
+}
+
+.dark-mode .content p {
+    color: #e8e8e8;
+}
+
+.dark-mode .aviso-leitura {
+    background: linear-gradient(
+        to bottom,
+        #3b3224,
+        #2a241a
+    );
+
+    color: #f0e6c8;
+    border: 2px solid #8a7548;
+}
+
+.dark-mode .aviso-leitura::before,
+.dark-mode .aviso-leitura::after {
+    color: #d8c48a;
+}
+
+/* Botão flutuante que aparece ao clicar no parágrafo */
+#pinPopover {
+    position: absolute;
+    z-index: 1000;
+    background: #ff6122;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    display: none; /* Escondido por padrão */
+}
+
+/* O Pin fixado no texto */
+.pin-fixed {
+    display: inline-block;
+    cursor: pointer;
+    font-size: 20px;
+    margin-left: 10px;
+    transition: transform 0.2s;
+    user-select: none;
+}
+
+.pin-fixed:hover { transform: scale(1.4); }
+
+/* Card na Sidebar */
+.pin-card {
+    background: #1e1e1e;
+    border-left: 4px solid #ff6122;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    position: relative;
+    cursor: pointer;
+}
+.pin-card small { color: #888; display: block; margin-bottom: 5px; }
+.pin-card p { font-size: 12px; color: #eee; margin: 0; font-style: italic; }
+.btn-del-pin { position: absolute; top: 5px; right: 5px; background: none; border: none; color: #555; cursor: pointer; }
