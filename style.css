@@ -18,9 +18,13 @@ header h1 {
     font-size: 32px;
 }
 
-.layout {
-    display: flex;
+.layout{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:40px;
 }
+
 
 .sidebar {
     width: 280px;
@@ -41,12 +45,14 @@ header h1 {
     color: white;
 }
 
-.content {
-    flex: 1;
-    padding: 40px;
-    max-width: 800px;
-    margin: auto;
+
+.content{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    padding:60px 30px;
 }
+
 
 .content h2 {
     font-family: 'Cinzel', serif;
@@ -69,6 +75,7 @@ button {
     padding: 10px 15px;
     padding-top: 20px;
     margin-top: 20px;
+    
     background: #6b3e1f;
     color: white;
     border: none;
@@ -162,18 +169,12 @@ body {
 
 
 
-/* Responsivo */
-@media (max-width: 600px) {
-    .book-container {
-        width: 220px;
-        height: 320px;
-    }
-}
+
 /* ================= BASE ================= */
 
 body {
     margin: 0;
-    background: radial-gradient(circle at center, #ece8e8, #f7f5f5);
+    background: radial-gradient(circle at center, #fffefe, #f7f5f5);
     color: #000000;
     font-family: 'Cormorant Garamond', serif;
     overflow-x: hidden;
@@ -280,7 +281,7 @@ header h1 {
     padding: 30px;
     max-width: 800px;
     margin: auto;
-    line-height: 1.9;
+    line-height: 1.2;
     animation: fadeIn 0.6s ease;
 }
 
@@ -324,6 +325,7 @@ button:hover {
 
 /* MOBILE */
 
+
 @media (max-width: 900px) {
     .layout {
         flex-direction: column;
@@ -350,7 +352,7 @@ button:hover {
     width: 100%;
     height: 100%;
 
-    background: linear-gradient(to right, #f5f0e6 0%, #e8e1d5 100%);
+    background: linear-gradient(to right, #ffffff 0%, #ffffff 100%);
     border-radius: 12px;
 
     box-shadow:
@@ -362,39 +364,6 @@ button:hover {
 
 /* ===== RESPONSIVO MOBILE ===== */
 
-@media (max-width: 768px) {
-
-    .intro-screen {
-        height: 100vh;
-        padding: 20px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        perspective: 900px;
-    }
-
-    .book-container {
-        width: 85vw;
-        height: 55vh;
-        max-width: 350px;
-    }
-
-    .book-cover {
-        border-width: 3px;
-    }
-
-    .book-cover h1 {
-        font-size: 18px;
-        text-align: center;
-        padding: 10px;
-    }
-
-    #startReading {
-        padding: 10px 20px;
-        font-size: 14px;
-    }
-
-}
 .book-cover {
     background: 
         url("Midia/istockphoto-467429011-612x612.jpg");
@@ -488,14 +457,9 @@ button:hover {
     font-family: "Georgia", serif;
     font-size: 18px;
     line-height: 1.8;
-    color: #2b2b2b;
+    color: #ee0a0a;
 }
-@media (max-width: 768px) {
-    .chapter-content {
-        font-size: 16px;
-        line-height: 1.8;
-    }
-}
+
 /* ================= 1. BASE E INTRO (PRETO TOTAL) ================= */
 body {
     margin: 0;
@@ -628,23 +592,7 @@ body {
 
 
 /* ================= 5. RESPONSIVO ================= */
-@media (max-width: 900px) {
-    #layout {
-        flex-direction: column;
-    }
-    .sidebar {
-        width: 100%;
-        height: auto;
-        position: relative;
-        padding: 20px;
-    }
-    .content {
-        padding: 30px 15px;
-    }
-    #chapterContent {
-        font-size: 17px;
-    }
-}
+
 /* Container do texto da história */
 .story-text p {
     margin-bottom: 25px; /* Espaço entre parágrafos igual ao Wattpad */
@@ -996,6 +944,7 @@ body.reading-mode {
     color: #e0e0e0 !important;
 }
 
+
 /* Área principal */
 .dark-mode .content {
     background-color: #1e1e1e !important;
@@ -1166,8 +1115,8 @@ body.reading-mode {
 }
 
 .content {
-    background: #f4efe6;
-    padding: 40px;
+    background: #ffffff;
+    padding: 30px;
     border-radius: 8px;
 }
 
@@ -1271,3 +1220,330 @@ body.reading-mode {
 .pin-card small { color: #888; display: block; margin-bottom: 5px; }
 .pin-card p { font-size: 12px; color: #eee; margin: 0; font-style: italic; }
 .btn-del-pin { position: absolute; top: 5px; right: 5px; background: none; border: none; color: #555; cursor: pointer; }
+
+/* =========================
+RESPONSIVO CELULAR
+========================= */
+
+#menuToggle{
+    display:none;
+    font-size:26px;
+    background:none;
+    border:none;
+    cursor:pointer;
+    color:inherit;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px){
+
+/* layout não usa sidebar */
+
+.layout{
+    display:block;
+}
+
+/* sidebar escondida */
+
+.sidebar{
+    position:fixed;
+    top:0;
+    left:-280px; /* fora da tela */
+    width:260px;
+    height:100%;
+    background:#111;
+    padding:20px;
+    overflow-y:auto;
+    transition:0.3s;
+    z-index:2000;
+}
+
+/* quando abre */
+
+.sidebar.open{
+    left:0;
+}
+
+/* botão menu */
+
+#menuToggle{
+    display:block;
+    position:fixed;
+    top:15px;
+    left:15px;
+    z-index:3000;
+}
+
+/* área do texto */
+
+.content{
+    width:100%;
+    padding:20px;
+}
+
+/* texto do livro */
+
+.story-text{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* imagens responsivas */
+
+.story-text img{
+    max-width:100%;
+    height:auto;
+}
+
+/* título */
+
+h2{
+    font-size:24px;
+}
+
+/* evitar barra branca lateral */
+
+body{
+    overflow-x:hidden;
+}
+
+}
+
+@media (max-width: 900px) {
+    #layout {
+        flex-direction: column;
+    }
+
+    /* Sidebar vira menu lateral escondido */
+    .sidebar {
+        position: fixed;
+        left: -280px;
+        z-index: 10000;
+        transition: 0.3s ease;
+        box-shadow: 5px 0 15px rgba(0,0,0,0.5);
+    }
+
+    .sidebar.open {
+        left: 0;
+    }
+
+    .content {
+        padding: 60px 15px 30px 15px; /* Espaço para o botão de menu */
+    }
+
+    #chapterContent h2 {
+        font-size: 22px;
+    }
+
+    .story-text p {
+        font-size: 17px; /* Letra levemente menor no celular */
+        text-indent: 1em;
+    }
+
+    .book-container {
+        width: 240px;
+        height: 340px;
+    }
+
+    /* Botão flutuante para o menu */
+    #menuToggle {
+        display: block !important;
+        position: fixed;
+        top: 15px;
+        left: 15px;
+        z-index: 10001;
+        background: #ff6122;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+}
+
+/* Ajustes de Marcadores e Barra */
+#progressBar {
+    height: 4px;
+    background: #ff6122;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 11000;
+}
+
+.pin { color: #ff6122; font-weight: bold; margin-left: 5px; cursor: pointer; }
+.story-text {
+   
+    padding: 40px;
+    border-radius: 8px;
+}
+/* Estilo para o "Quadrado" no Modo Claro */
+.story-text {
+    background-color: #eee9d14b; /* Ou uma cor levemente diferente do fundo da página */
+    max-width: 700px;         /* Limita a largura para ficar centralizado */
+    margin: 0 auto;           /* Centraliza o quadrado na tela */
+    padding: 50px;            /* Espaço entre o texto e a borda do quadrado */
+    border-radius: 8px;       /* Arredonda as pontas */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* Sombra suave para dar profundidade */
+}
+
+/* Garante que o fundo da página seja diferente do quadrado para ele aparecer */
+#layout:not(.dark-mode) {
+    background-color: #ffffff; /* Um bege bem clarinho (estilo papel) */
+}
+@media (max-width: 900px) {
+    /* 1. Ajuste do Container do Livro para não vazar */
+    .book-container {
+        width: 280px; /* Reduzi um pouco para garantir margens */
+        height: 380px;
+        max-width: 90%; 
+    }
+
+    /* 2. Ajuste de Espaçamento do Texto (O Quadrado) */
+    .content {
+        padding: 30px; /* Reduzi as laterais para o texto respirar */
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .story-text {
+        padding: 20px; /* Quadrado interno menor no celular */
+        font-size: 17px;
+        line-height: 1.6;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* 3. Corrigindo o erro das imagens "estourando" o espaço */
+    img {
+        margin-top: 30px;
+        margin-bottom: 30px; /* Troquei o 80% por 30px */
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* 4. Título */
+    #chapterContent h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    /* 5. Sidebar (Garantir que não empurre o conteúdo) */
+    .sidebar {
+        width: 260px;
+        left: -270px;
+    }
+}  
+@media (max-width: 900px) {
+    /* Faz o layout ocupar 100% da largura, ignorando a sidebar */
+    #layout {
+        display: block; /* Muda de flex para block no mobile */
+        width: 100%;
+    }
+
+    /* Esconde a barra lateral completamente para fora da tela */
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -280px; /* Valor maior que a largura dela para sumir */
+        width: 260px;
+        height: 100vh;
+        z-index: 10000; /* Garante que ela fique por cima de tudo ao abrir */
+        transition: 0.3s ease-in-out;
+        visibility: hidden; /* Garante que não seja clicável enquanto invisível */
+    }
+
+    /* Classe que será adicionada via JavaScript para mostrar a barra */
+    .sidebar.open {
+        left: 0;
+        visibility: visible;
+        box-shadow: 5px 0 15px rgba(0,0,0,0.5);
+    }
+} 
+#darkModeToggle {
+    position: fixed;
+    top: 15px;      /* Alinhado na mesma altura do menuToggle */
+    right: 15px;    /* Jogado totalmente para a direita */
+    z-index: 10001; /* Mesma camada do botão de menu */
+    
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    
+    background: #f1f1f1;
+    color: #333;
+    border: 1px solid #ddd;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* Ajuste das cores no Modo Escuro */
+.dark-mode #darkModeToggle {
+    background: #333;
+    color: #ff8c42; /* Cor de destaque (laranja/sol) */
+    border: 1px solid #444;
+}
+@media (max-width: 900px) {
+    #chapterContent h2 {
+        margin-top: 60px; /* Dá espaço para os botões não cobrirem o título */
+        font-size: 22px;
+        padding: 0 20px;
+    }
+}
+@media (max-width: 900px) {
+    /* 1. Esconder os botões de marcadores (salvar e remover) */
+    #saveBookmark, 
+    #removeBookmark, 
+    .pin-popover, 
+    #pinPopover {
+        display: none !important;
+    }
+
+    /* 2. Diminuir botões Próximo e Anterior */
+    .navigation {
+        margin: 30px 0; /* Menos espaço ao redor */
+        display: flex;
+        justify-content: center;
+        gap: 10px; /* Botões mais próximos */
+    }
+
+    .navigation button {
+        padding: 8px 15px; /* Botão mais baixo e menos largo */
+        font-size: 25px;    /* Letra menor */
+        border-radius: 20px; /* Mantém o estilo arredondado */
+        min-width: 100px;   /* Garante um tamanho mínimo tocável */
+    }
+}
+@media (max-width: 900px) {
+    .aviso-leitura {
+        width: 95vw;          /* Ocupa quase a tela toda lateralmente */
+        max-width: none;      /* Remove limites de largura anteriores */
+        margin: 20px auto;    /* Centraliza e dá um respiro vertical */
+        padding: 20px 15px;   /* Reduz o padding interno (chega de linguiça!) */
+        font-size: 16px;      /* Diminui levemente a letra para caber mais palavras por linha */
+        line-height: 1.5;     /* Ajusta o espaçamento entre linhas */
+        box-sizing: border-box; /* Garante que as bordas não empurrem o elemento pra fora */
+    }
+
+    .aviso-leitura::before,
+    .aviso-leitura::after {
+        font-size: 18px;      /* Estrelinhas um pouco menores no celular */
+        margin: 10px 0;
+    }
+}
+@media (max-width: 900px) {
+    .aviso-leitura {
+        border-width: 2px;    /* Borda mais fina no mobile fica mais delicado */
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Sombra mais leve */
+    }
+}

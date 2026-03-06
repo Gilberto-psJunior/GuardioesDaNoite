@@ -7,12 +7,15 @@
 
     <link rel="icon" type="image/png" href="ChatGPT Image 4 de mar. de 2026, 11_35_53.png">
     <link rel="stylesheet" href="style.css">
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&family=Inter:wght@500;600&family=Merriweather:wght@700&display=swap" rel="stylesheet">
 </head>
 
 <body class="intro-mode"> <header id="mainHeader" style="display: none;">
+   <button id="menuToggle">☰</button>
     <h1>Guardiões da Noite : A Ordem dos Caçadores</h1>
+
 </header>
 
 <div class="intro-screen">
@@ -36,9 +39,7 @@
 
 <div class="layout" id="layout" style="display: none;">
     <aside class="sidebar">
-        <button id="darkModeToggle" onclick="toggleDarkMode()">
-    🌙 Modo Noturno
-</button>
+    <button id="darkModeToggle" title="Alternar Modo Escuro">🌙</button>
         <h3>Capítulos</h3>
         <div id="chapterList"></div>
     </aside>
@@ -49,9 +50,7 @@
         <div class="navigation">
             <button onclick="prevChapter()">◀ Anterior</button>
             <button onclick="nextChapter()">Próximo ▶</button>
-            <div class="bookmark-controls">
-    <button onclick="saveBookmark()">📌 Salvar Marcador</button>
-    <button onclick="removeBookmark()">❌ Remover Marcador</button>
+           
 </div>
 
         </div>

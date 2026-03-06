@@ -481,21 +481,33 @@ function changeFontSize(action) {
 
 function toggleDarkMode() {
     document.body.classList.toggle("dark-mode");
-
     const isDark = document.body.classList.contains("dark-mode");
     localStorage.setItem("darkMode", isDark);
+    
+    // Opcional: Trocar o ícone do botão se quiser
+    const btn = document.getElementById("darkModeToggle");
+    if (btn) btn.innerHTML = isDark ? "☀️" : "🌙";
 }
 
 function loadDarkMode() {
     const saved = localStorage.getItem("darkMode");
+    const btn = document.getElementById("darkModeToggle");
 
     if (saved === "true") {
         document.body.classList.add("dark-mode");
+        if (btn) btn.innerHTML = "☀️";
     }
 }
 
-document.addEventListener("DOMContentLoaded", loadDarkMode);
+// Isso garante que o botão funcione quando a página carregar
+document.addEventListener("DOMContentLoaded", () => {
+    loadDarkMode();
 
+    const btn = document.getElementById("darkModeToggle");
+    if (btn) {
+        btn.addEventListener("click", toggleDarkMode);
+    }
+});
 /* =========================
    NEVASCA NA INTRO
 ========================= */
@@ -565,3 +577,15 @@ function startSnow() {
 
 document.addEventListener("DOMContentLoaded", startSnow);
 
+document.addEventListener("DOMContentLoaded", function(){
+
+const menuToggle = document.getElementById("menuToggle");
+const sidebar = document.querySelector(".sidebar");
+
+if(menuToggle){
+menuToggle.addEventListener("click", function(){
+    sidebar.classList.toggle("open");
+});
+}
+
+});
