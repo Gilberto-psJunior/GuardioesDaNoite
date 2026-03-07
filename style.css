@@ -1519,31 +1519,68 @@ body{
 
     .navigation button {
         padding: 8px 15px; /* Botão mais baixo e menos largo */
-        font-size: 25px;    /* Letra menor */
+        font-size: 14px;    /* Letra menor */
         border-radius: 20px; /* Mantém o estilo arredondado */
         min-width: 100px;   /* Garante um tamanho mínimo tocável */
     }
 }
 @media (max-width: 900px) {
     .aviso-leitura {
-        width: 95vw;          /* Ocupa quase a tela toda lateralmente */
+        width: 100%;          /* Ocupa quase a tela toda lateralmente */
         max-width: none;      /* Remove limites de largura anteriores */
         margin: 20px auto;    /* Centraliza e dá um respiro vertical */
-        padding: 20px 15px;   /* Reduz o padding interno (chega de linguiça!) */
-        font-size: 16px;      /* Diminui levemente a letra para caber mais palavras por linha */
+        padding: 15px ;   /* Reduz o padding interno (chega de linguiça!) */
+             /* Diminui levemente a letra para caber mais palavras por linha */
         line-height: 1.5;     /* Ajusta o espaçamento entre linhas */
         box-sizing: border-box; /* Garante que as bordas não empurrem o elemento pra fora */
+        text-align: center;
+        font-size: 25px;
+    }
+    .content{
+        padding: 5px;
     }
 
     .aviso-leitura::before,
     .aviso-leitura::after {
-        font-size: 18px;      /* Estrelinhas um pouco menores no celular */
+        font-size: 25px;      /* Estrelinhas um pouco menores no celular */
         margin: 10px 0;
     }
 }
+.aviso-leitura {
+    font-style: italic;
+}
 @media (max-width: 900px) {
     .aviso-leitura {
-        border-width: 2px;    /* Borda mais fina no mobile fica mais delicado */
-        box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Sombra mais leve */
+        width: 90%;           /* Ocupa 90% da largura da tela */
+        margin: 30px auto;    /* Centraliza o bloco na página */
+        padding: 25px 20px;   /* Padding equilibrado: nem muito, nem pouco */
+        
+        display: flex;        /* Ativa o flexbox para centralizar tudo */
+        flex-direction: column;
+        align-items: center;  /* Centraliza as estrelinhas e o conteúdo */
+        justify-content: center;
+        
+        text-align: center;   /* Centraliza o texto */
+        font-size: 16px;      /* Tamanho de leitura confortável */
+        line-height: 1.6;     /* Espaçamento entre linhas elegante */
+        
+        box-sizing: border-box;
+    }
+
+    /* Ajuste específico para os parágrafos dentro do aviso */
+    .aviso-leitura p {
+        margin: 0;
+        text-indent: 0 !important; /* Remove o recuo da primeira linha só no aviso */
+        width: 100%;
+    }
+
+    .aviso-leitura::before,
+    .aviso-leitura::after {
+        content: "✦ ✦ ✦";
+        font-size: 18px;
+        margin: 10px 0;
+        display: block;
+        width: 100%;
+        text-align: center;
     }
 }

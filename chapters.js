@@ -700,5 +700,168 @@ Anões não dobram seus joelhos nem mesmo a seus reis, mas Godofredo reverenciou
 `
 },
 
+{
+    title:`capitulo III - O Nunca-morto`,
+    content:`
+    
+ Eles não puderam sequer lamentar a partida de um amigo. Umop sabia que era apenas uma questão de tempo até Lucano retornar — e, desta vez, ele próprio estava ferido e com um caçador a menos.
+
+— Umop, você está ferido... — disse Dave, assustado e preocupado. — "O que é aquele cara? Lucano... ele é o Devorador que os caçadores tanto temem encontrar?"
+
+Umop respirou com dificuldade antes de responder.
+
+— Dave, eu sei que é complicado entender agora... mas seus pais... eles são caçadores poderosos. Por isso, mercenários e criaturas sempre tentaram te encontrar. Ainda não posso contar tudo sobre eles. Isso está fora do meu controle...
+
+Fazendo uma careta de dor, continuou:
+
+— Tivemos que vir para a Terra para que não nos encontrassem. Foi dito que, se você não despertasse sua aura até os doze anos, ela jamais despertaria... e você nunca poderia voltar para Gaia.
+
+Ele fez uma pausa curta.
+
+— Mas agora é diferente. Você está pronto para passar pelo treinamento da Black House. Mesmo que continuássemos escondidos aqui, agora que sua aura despertou, criaturas e pessoas mal-intencionadas não parariam de nos caçar. Precisamos ir imediatamente para a Black House.
+Lucano é um "Nunca-Morto". Ele tomará outros corpos para nos perseguir. Neste exato momento, já deve estar a caminho. Podemos destruir seu corpo, mas sua alma continuará vagando até encontrar alguém de aura fraca.
+
+Umop apertou a foice.
+
+— Lucano é um velho inimigo dos caçadores. Há muito tempo, foi aluno da Black House, mas seu sangue ancestral o corrompeu. Ele tentou destruir a ordem... tentou matar você e seus pais. Foi impedido e aprisionado no Vale das Sombras, onde deveria ter permanecido para sempre.
+Ninguém jamais escapou de lá. Não sei o que aconteceu, mas agora não somos só nós: todos os caçadores correm perigo.
+
+O anão não perdeu tempo. Começou a desenhar uma runa de transporte na parede. Mas ir para a Black House não era simples: apenas caçadores autorizados podiam invocar aquela runa. Ela era complexa, coberta por inscrições na língua antiga.
+
+— Você não está em condições de desenhar isso agora, Umop — disse Godofredo. — Descanse. Não sou tão rápido quanto você, mas dou conta.
+
+Enquanto Godofredo traçava a runa, Angel despertou. Tentou mergulhar no chão, mas Umop a segurou pelo braço com a única mão que ainda funcionava.
+
+— Você nos deve explicações, Vagante. Não vejo alguém com seus poderes vagando livremente entre planos e sonhos há muito tempo.
+Você e Lucano chegaram juntos aqui, não foi? Mas, no último momento, você mudou de lado. O que aconteceu? Como conheceu Lucano? Por que andava com um Devorador?
+
+— Eu não falo com a escória da Black House! — respondeu ela.
+
+A menina fantasma tornou-se intangível, escapando da mão de Umop. Mais uma vez, atravessou o chão e desapareceu.
+
+— Ah... ela sempre sai na hora certa — murmurou uma voz vinda das sombras. — Essa é minha garota. Pode ter fraquejado com o Dave... está no sangue dele ser galanteador, pelo visto.
+
+Das sombras surgiu uma figura corpulenta, empunhando um enorme cutelo.
+
+Lucano havia retornado — agora no corpo do açougueiro do bairro.
+
+Ele arremessou a lâmina. Antes que Godofredo pudesse terminar a runa, metade de seu braço caiu no chão. O cutelo se cravou na parede oposta com tamanha força que, por um instante, nem houve tempo para o sangue escorrer.
+
+Tomado pela fúria, o anão não deixaria aquilo passar. Estava envergonhado por ter abandonado o campo de batalha para salvar Angel — mas agora, nada o deteria. Nem mesmo a perda do braço.
+
+Ele enrijeceu o membro decepado até próximo ao cotovelo. Os anões possuíam a técnica de endurecer o próprio corpo para a batalha — algo que exigia muito deles. Mas, naquele momento, tudo o que Godofredo desejava era destruir o Devorador.
+
+Umop segurou a foice, pronto para lutar, mas foi impedido por um grito estrondoso:
+
+— NÃO! Eu vou matar esse desgraçado! Por causa desse maldito, Tarvir está morto! Não vou deixar que alguém mate um caçador sem sofrer muito! Ele pode até voltar dos mortos, mas hoje vou chutar essa bunda imortal até ele se arrepender de possuir esse sangue ancestral!
+
+O anão saltou e desferiu um soco tão poderoso que lançou o homem gordo através da parede, arremessando-o para a rua.
+
+— Umop! Termine a runa e saia daqui com Dave! Vão agora! Eu alcanço vocês depois!
+
+Dave correu e abraçou Godofredo. O anão estivera ao seu lado desde que ele se lembrava. Quando soube que Umop estava em missão para protegê-lo em outro mundo, Godofredo não pensou duas vezes antes de partir em sua ajuda.
+
+Eles haviam dividido caçadas por anos, lutado lado a lado inúmeras vezes. Godofredo jamais abandonara Umop. Mas agora... era diferente. Até Dave podia sentir.
+A honra do anão estava ferida — talvez de forma irreversível — e nada mudaria sua decisão de lutar até despedaçar cada centímetro daquela criatura.
+
+Godofredo arremessou Dave em direção a Umop, que o agarrou no ar. A runa estava completa.
+
+Ao cruzarem olhares, mais de um milhão de coisas foram ditas — sem que uma única palavra fosse pronunciada.
+
+Então, em uníssono:
+
+— Vê se não morre!
+
+— Vê se não morre!
+
+Os dois sorriram. Umop cruzou o portal ao lado de Dave, que se apagou no mesmo instante.
+Agora, Godofredo estava sozinho com a criatura. Não precisava mais se preocupar com ninguém além de seu inimigo.
+
+O cutelo foi puxado com força, como se atraído por magnetismo, e voou em direção ao anão. Godofredo saltou para trás e bloqueou o ataque com o braço enrijecido como aço.
+
+— Ah... eu pensei que, em um momento como esse, você ficaria vulnerável — disse a criatura. — É inevitável, anão. Mesmo que consiga me matar aqui, eu continuarei voltando... e me fortalecendo. Até tomar o corpo daquele menino.
+Vou matar todos vocês usando o corpo da criança que passaram tanto tempo criando. Isso vai ser fantástico.
+
+Antes que pudesse continuar, o devorador foi interrompido por um soco brutal.
+O som do impacto ecoou como um trovão, desfigurando completamente o rosto daquele que um dia fora o açougueiro.
+
+O corpo da criatura começou a se deformar, retorcendo-se até assumir uma forma grotesca: metade humano, metade aranha gigante. Com novos braços em formato de garras, disparou uma sequência de ataques contra o anão.
+
+Godofredo conseguiu alcançar seu martelo e desferiu outro golpe com força descomunal, mas dessa vez Lucano segurou seu braço com as patas aracnídeas.
+
+— Você não faz ideia do quanto foi degradante ficar preso naquele lugar — rosnou a criatura. — No Vale das Sombras não existe luz... e o tempo não passa.
+Eu estava acorrentado, enquanto outros malditos monstros vagavam livres, perturbando-me sempre que podiam. Mordiam minha carne, sugavam minha aura.
+
+A criatura riu, com ódio.
+
+— Vocês podem me chamar de monstro, mas enviar alguém para um lugar daqueles... vocês, caçadores, são piores do que aquilo que caçam.
+
+Houve uma pausa.
+
+— Aquela menina foi enviada para lá, você sabia? Uma garotinha. Tentaram prendê-la, mas foi inútil. Com os poderes que ela tem, podia sair quando quisesse.
+O pior... é que ela sempre voltava ao Vale das Sombras. Um lugar de monstros, malditos e amaldiçoados... só porque vocês estavam perseguindo-a.
+
+O tom tornou-se venenoso.
+
+— Talvez você não saiba, anão, mas aquela menina é a inimiga número um de Black House. Ela sabe demais. Tentaram silenciá-la... mas falharam.
+Eu sabia que era apenas uma questão de tempo até que sua curiosidade a trouxesse até mim.
+
+Lucano respirou fundo.
+
+— Eu podia sentir o ódio dela só de vê-la passar. Fui paciente. Quando apareceu diante de mim, usei tudo o que tinha para manipulá-la e fazê-la me tirar daquele lugar maldito.
+Passei anos sendo torturado... anos. O mundo mudou. Eu estava fraco, decadente. Meu corpo, minha mente... minha alma.
+
+Ele sorriu, torto.
+
+— Ao me libertar daquele corpo, vocês me ajudaram. Este que uso agora é fraco, mas não carrega estigmas. E por isso... não será tão fácil me matar de novo.
+
+Enquanto o monstro se sentia superior, despejando sua dor, Godofredo fingia estar imobilizado. Discretamente, movia o pé, tentando alcançar o pedaço do próprio braço que jazia no chão.
+
+— Estou pensando em deixá-lo viver sem os braços — continuou Lucano. — Apenas para espalhar o terror. Vou te desfigurar, te incapacitar... isso enviará um recado aos outros caçadores.
+
+Dizendo isso, o devorador expeliu ferrões enormes de seu rosto deformado e avançou. Um deles atingiu o olho e a bochecha do anão, que conseguiu desviar por pouco.
+
+Godofredo cuspiu sangue.
+
+Godofredo cuspiu sangue
+
+<img src="Midia/godofredovslucano.jfif" alt="Floresta Sombria">
+
+
+— Lucano... você esqueceu a lição mais importante de um caçador em batalha.
+
+A criatura riu.
+
+— Ato número três — continuou o anão. — Observe em silêncio na escuridão... e, no momento certo, golpeie como um ferrão.
+
+Num movimento rápido, Godofredo chutou o braço decepado para o alto. Com a outra mão, agarrou-o — o membro tornou-se metal no mesmo instante — e, com toda a força restante, cravou o golpe no coração da criatura.
+
+O devorador gritou.
+
+O som foi tão alto que ecoou por toda a rua. As casas se iluminaram como estrelas despertando. Turvos saíram de suas moradias, confusos, desesperados. Alguns mais corajosos correram até a frente da taverna.
+
+Onde antes havia sangue negro espalhado, tudo o que conseguiam ver era apenas a destruição da batalha.
+Turvos não podem enxergar criaturas oriundas de Necron. Podiam ver apenas o anão ferido... se ele ainda estivesse ali.
+
+Assim que a criatura caiu morta, caçadores de Black House surgiram para ajudar Godofredo. Eles sabiam que, se interferissem durante a luta, poderiam ser atacados pelo próprio anão. Por isso, apenas observaram.
+
+Ao fim, recolheram Godofredo e o corpo da criatura, partindo rapidamente.
+
+Enquanto corriam em direção à floresta para usar a runa de transporte, um dos caçadores questionou:
+
+— E agora? O que vamos fazer sobre a morte do açougueiro?
+
+O responsável pelo resgate, enquanto desenhava a runa no chão, respondeu com frieza:
+
+— Um gnomo vira-vira assumirá o lugar dele por um tempo... depois fingirá morrer de causas naturais.
+Os turvos nunca percebem um metamorfo.
+
+enquanto isso Dave e Umop estavam em black house finalmente , Umop não acreditava ,sonhou com esse momento cada dia da sua vida depois de ir para a terra , e agora finalmente retornara
+
+
+    
+    `
+}
+
 
 ];
