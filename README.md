@@ -24,7 +24,7 @@ Netlify
 
 Clone o repositório:
 
-git clone SEU-LINK-DO-GITHUB
+git clone (https://github.com/Gilberto-psJunior/)
 
 Entre na pasta:
 
